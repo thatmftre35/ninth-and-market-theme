@@ -1,9 +1,9 @@
 [
   {
     "name": "theme_info",
-    "theme_name": "Dawn",
-    "theme_version": "15.4.1",
-    "theme_author": "Shopify",
+    "theme_name": "Ninth and Market",
+    "theme_version": "1.0.0",
+    "theme_author": "Ninth and Market",
     "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
     "theme_support_url": "https://support.shopify.com/"
   },
@@ -1449,6 +1449,23 @@
         "id": "cart_color_scheme",
         "label": "t:sections.all.colors.label",
         "default": "scheme-1"
+      }
+    ]
+  },
+  {
+    "name": "Record Label",
+    "settings": [
+      {
+        "type": "text",
+        "id": "label_name",
+        "label": "Label Name",
+        "default": "Ninth and Market"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_label_on_cards",
+        "label": "Show label name on product cards",
+        "default": false
       }
     ]
   }
