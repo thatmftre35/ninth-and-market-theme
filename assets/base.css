@@ -3595,3 +3595,50 @@ details-disclosure > details {
     transform: translateX(100%) scaleX(0);
   }
 }
+
+/* ============================================================
+   NINTH AND MARKET — Record Label Theme Overrides
+   ============================================================ */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(var(--color-foreground), 0.2);
+  color: rgb(var(--color-foreground));
+}
+
+/* Uppercase headings with letter-spacing */
+h1, h2, h3, h4, h5, h6,
+.h0, .h1, .h2, .h3, .h4, .h5 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Subtle hover transition on links */
+a {
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.75;
+}
+
+/* Variant pills — format selector styling */
+.product-form__input--pill input[type="radio"] + label {
+  min-width: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.8rem;
+  border-radius: 0;
+}
+
+/* Clean badge styling */
+.badge {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.65rem;
+}
